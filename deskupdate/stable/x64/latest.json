@@ -5,7 +5,7 @@
   "min_version" : "0.0.0.0",
   "notes" : 
   {
-    "zh" : "· 系统设置里的「启用经典右键菜单」注明需要重启 Windows 资源管理器才生效"
+    "zh" : "· 新增「系统清理」：临时文件、浏览器 / 智能体缓存、Windows 更新缓存、组件存储、回收站；浏览器还能清理 Edge / WebView2 的旧版本\r\n· 设置中心 →「快捷键」可给系统清理绑定全局热键\r\n· 设置中心新增「类型编辑」，可自定义整理到盒子时的扩展名分组"
   },
   "notes_url" : {},
   "packages" : 
@@ -17,32 +17,32 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "faa0f8b9f57f7829730d2c66a7347eed7d2405a2582fb4bf203bf5bbc0f598a8",
-          "size" : 22720000
+          "sha256" : "85375cfcd6dc58eae988a8a4e1db3555a2e57c038d13f00b4d4f8f45af593ad4",
+          "size" : 28328448
         },
         {
           "mode" : "replace",
           "path" : "zkdesk_svc.exe",
-          "sha256" : "38ebe0811e27c6860ac98b6f075c5aa693740af5c0e6abda3cbf242c829e30c9",
-          "size" : 588800
+          "sha256" : "64be29e0e6504e8bfcf920bb0ccce303ec3dc49d1f980a80f39de409971813cf",
+          "size" : 650752
         },
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "425e3196913529c7244470c1a072e668cf42c2881eab7ac05c265163ff37d1b7",
+          "sha256" : "1bc77277ccf707e97e4186aa2850ecb39899c4577a2dcf6b0f53d7d8e00809b3",
           "size" : 933888
         }
       ],
       "from" : 
       [
-        "1.5.0.0"
+        "1.5.1.0"
       ],
-      "id" : "delta-1.5.0.0-1.5.1.0",
+      "id" : "delta-1.5.1.0-1.6.0.0",
       "kind" : "delta",
       "seeds" : [],
-      "sha256" : "36f567f4d3d6cf5f830cc9079b108c6fda245d896fc5a4e114526aeefb1a0fca",
-      "size" : 11276816,
-      "url" : "1.5.1.0/zkdesk-1.5.0.0-to-1.5.1.0-x64.zip"
+      "sha256" : "3ae0ec7b393bc84e5501c31843e7409a0b7d83f0d3a81fa5265dbca221a0f4fb",
+      "size" : 13505440,
+      "url" : "1.6.0.0/zkdesk-1.5.1.0-to-1.6.0.0-x64.zip"
     },
     {
       "delete" : [],
@@ -111,19 +111,19 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "faa0f8b9f57f7829730d2c66a7347eed7d2405a2582fb4bf203bf5bbc0f598a8",
-          "size" : 22720000
+          "sha256" : "85375cfcd6dc58eae988a8a4e1db3555a2e57c038d13f00b4d4f8f45af593ad4",
+          "size" : 28328448
         },
         {
           "mode" : "replace",
           "path" : "zkdesk_svc.exe",
-          "sha256" : "38ebe0811e27c6860ac98b6f075c5aa693740af5c0e6abda3cbf242c829e30c9",
-          "size" : 588800
+          "sha256" : "64be29e0e6504e8bfcf920bb0ccce303ec3dc49d1f980a80f39de409971813cf",
+          "size" : 650752
         },
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "425e3196913529c7244470c1a072e668cf42c2881eab7ac05c265163ff37d1b7",
+          "sha256" : "1bc77277ccf707e97e4186aa2850ecb39899c4577a2dcf6b0f53d7d8e00809b3",
           "size" : 933888
         }
       ],
@@ -131,7 +131,7 @@
       [
         "*"
       ],
-      "id" : "full-1.5.1.0",
+      "id" : "full-1.6.0.0",
       "kind" : "full",
       "seeds" : 
       [
@@ -141,15 +141,15 @@
           "path" : "Modules/Modules.json"
         }
       ],
-      "sha256" : "3edeb00c531d05c351700b6f037ab7633b3189720e8dc9dc148b982547fa75f0",
-      "size" : 11736402,
-      "url" : "1.5.1.0/zkdesk-1.5.1.0-x64-full.zip"
+      "sha256" : "1ed2e0f245c0f934d807ffb0ef2d9c798624b1ae95732508066f314f25635a3f",
+      "size" : 13965026,
+      "url" : "1.6.0.0/zkdesk-1.6.0.0-x64-full.zip"
     }
   ],
   "paused" : false,
   "product" : "zkdesk",
-  "released_at" : "2026-11-25T01:03:21Z",
+  "released_at" : "2026-11-30T02:58:37Z",
   "rollout" : 100,
   "schema" : 1,
-  "version" : "1.5.1.0"
+  "version" : "1.6.0.0"
 }
