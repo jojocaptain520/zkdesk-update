@@ -1,143 +1,136 @@
 {
-  "arch" : "x64",
-  "channel" : "stable",
-  "mandatory" : false,
-  "min_version" : "0.0.0.0",
-  "notes" : 
-  {
-    "zh" : "· 动态壁纸更省电：默认 24 帧，全屏或最大化窗口挡住桌面时自动暂停\n· 清理完成后自动刷新，已经清空的项不再显示\n· 修复双击失效快捷方式会卡住桌面、待办窗口大小和位置被错误恢复，以及英文界面部分文字被截断\n"
+  "arch": "x64",
+  "channel": "stable",
+  "mandatory": false,
+  "min_version": "0.0.0.0",
+  "notes": {
+    "zh": "· 动态壁纸更省电：默认 24 帧，全屏或最大化窗口挡住桌面时自动暂停\r\n· 清理完成后自动刷新，已经清空的项不再显示\r\n· 修复双击失效快捷方式会卡住桌面、待办窗口大小和位置被错误恢复，以及英文界面部分文字被截断"
   },
-  "notes_url" : {},
-  "packages" : 
-  [
+  "notes_url": {},
+  "packages": [
     {
-      "delete" : [],
-      "files" : 
-      [
+      "delete": [],
+      "files": [
         {
-          "mode" : "replace",
-          "path" : "zkdesk64.exe",
-          "sha256" : "19687607367543f0783b4236ecfdf6491daed54d3f3198c2476fa955a3a090ce",
-          "size" : 28338688
+          "mode": "replace",
+          "path": "zkdesk64.exe",
+          "sha256": "19687607367543f0783b4236ecfdf6491daed54d3f3198c2476fa955a3a090ce",
+          "size": 28338688
         }
       ],
-      "from" : 
-      [
+      "from": [
         "1.6.0.0"
       ],
-      "id" : "delta-1.6.0.0-1.6.0.10",
-      "kind" : "delta",
-      "seeds" : [],
-      "sha256" : "78ff5b90278760f2167c434c54b3ff84ebc7d1ecd2971ab70b4695bded70f5f6",
-      "size" : 12807739,
-      "url" : "1.6.0.10/zkdesk-1.6.0.0-to-1.6.0.10-x64.zip"
+      "id": "delta-1.6.0.0-1.6.0.10",
+      "kind": "delta",
+      "seeds": [],
+      "sha256": "78ff5b90278760f2167c434c54b3ff84ebc7d1ecd2971ab70b4695bded70f5f6",
+      "size": 12807739,
+      "url": "1.6.0.10/zkdesk-1.6.0.0-to-1.6.0.10-x64.zip"
     },
     {
-      "delete" : [],
-      "files" : 
-      [
+      "delete": [],
+      "files": [
         {
-          "mode" : "replace",
-          "path" : "Modules/ContextMenuManager/ContextMenuManager.exe",
-          "sha256" : "1352c2222d2d28dd1a8824334f16c0676dfe88cd7211de873ec9b125f6782ec7",
-          "size" : 552960
+          "mode": "replace",
+          "path": "Modules/ContextMenuManager/ContextMenuManager.exe",
+          "sha256": "1352c2222d2d28dd1a8824334f16c0676dfe88cd7211de873ec9b125f6782ec7",
+          "size": 552960
         },
         {
-          "mode" : "seed",
-          "path" : "Modules/Modules.json",
-          "sha256" : "f31ed2beca57336f5ba0abc6ed685e9afebe7bcf0303d10655744ea0216b982c",
-          "size" : 852
+          "mode": "seed",
+          "path": "Modules/Modules.json",
+          "sha256": "f31ed2beca57336f5ba0abc6ed685e9afebe7bcf0303d10655744ea0216b982c",
+          "size": 852
         },
         {
-          "mode" : "preserve",
-          "path" : "ScreenSaver.scr",
-          "sha256" : "f533af8a6edde8267e7c36711b595176c0b8a39444238659dea5c103d783adc4",
-          "size" : 416256
+          "mode": "preserve",
+          "path": "ScreenSaver.scr",
+          "sha256": "f533af8a6edde8267e7c36711b595176c0b8a39444238659dea5c103d783adc4",
+          "size": 416256
         },
         {
-          "mode" : "replace",
-          "path" : "configs/files.json",
-          "sha256" : "f803b82116f6c22afded9155313ce415d24fecc3b61910e9b077d239b29151c6",
-          "size" : 1544
+          "mode": "replace",
+          "path": "configs/files.json",
+          "sha256": "f803b82116f6c22afded9155313ce415d24fecc3b61910e9b077d239b29151c6",
+          "size": 1544
         },
         {
-          "mode" : "replace",
-          "path" : "web/app.js",
-          "sha256" : "75581d6b3e896120e04b3f7e1b2c2be30c9ba83bf395d432b045a5e01c2c77ea",
-          "size" : 4466
+          "mode": "replace",
+          "path": "web/app.js",
+          "sha256": "75581d6b3e896120e04b3f7e1b2c2be30c9ba83bf395d432b045a5e01c2c77ea",
+          "size": 4466
         },
         {
-          "mode" : "replace",
-          "path" : "web/index.html",
-          "sha256" : "0da3e6caf0162d9486f7101a280a8887d33d62fd0b6529aaf1651db3e32f9e72",
-          "size" : 1544
+          "mode": "replace",
+          "path": "web/index.html",
+          "sha256": "0da3e6caf0162d9486f7101a280a8887d33d62fd0b6529aaf1651db3e32f9e72",
+          "size": 1544
         },
         {
-          "mode" : "replace",
-          "path" : "web/settings.css",
-          "sha256" : "ab50cc14540e6120e431c5dce659a3c300871b0ea0c47a9f2ae98ae4f63c21f1",
-          "size" : 4674
+          "mode": "replace",
+          "path": "web/settings.css",
+          "sha256": "ab50cc14540e6120e431c5dce659a3c300871b0ea0c47a9f2ae98ae4f63c21f1",
+          "size": 4674
         },
         {
-          "mode" : "replace",
-          "path" : "web/settings.html",
-          "sha256" : "a38d05bde5b3b4f355ddbd81d7788486684644b50758e7070e5d3f1732de5516",
-          "size" : 1357
+          "mode": "replace",
+          "path": "web/settings.html",
+          "sha256": "a38d05bde5b3b4f355ddbd81d7788486684644b50758e7070e5d3f1732de5516",
+          "size": 1357
         },
         {
-          "mode" : "replace",
-          "path" : "web/settings.js",
-          "sha256" : "e788ea571e669b920a708d715479b09dbae051f8947e14c62dfe119fe6e6643d",
-          "size" : 3036
+          "mode": "replace",
+          "path": "web/settings.js",
+          "sha256": "e788ea571e669b920a708d715479b09dbae051f8947e14c62dfe119fe6e6643d",
+          "size": 3036
         },
         {
-          "mode" : "replace",
-          "path" : "web/style.css",
-          "sha256" : "1471092de04c23a898849624b46ff553f8b42ad6dcc8ac33423c763c947d6397",
-          "size" : 6296
+          "mode": "replace",
+          "path": "web/style.css",
+          "sha256": "1471092de04c23a898849624b46ff553f8b42ad6dcc8ac33423c763c947d6397",
+          "size": 6296
         },
         {
-          "mode" : "replace",
-          "path" : "zkdesk64.exe",
-          "sha256" : "19687607367543f0783b4236ecfdf6491daed54d3f3198c2476fa955a3a090ce",
-          "size" : 28338688
+          "mode": "replace",
+          "path": "zkdesk64.exe",
+          "sha256": "19687607367543f0783b4236ecfdf6491daed54d3f3198c2476fa955a3a090ce",
+          "size": 28338688
         },
         {
-          "mode" : "replace",
-          "path" : "zkdesk_svc.exe",
-          "sha256" : "64be29e0e6504e8bfcf920bb0ccce303ec3dc49d1f980a80f39de409971813cf",
-          "size" : 650752
+          "mode": "replace",
+          "path": "zkdesk_svc.exe",
+          "sha256": "64be29e0e6504e8bfcf920bb0ccce303ec3dc49d1f980a80f39de409971813cf",
+          "size": 650752
         },
         {
-          "mode" : "replace",
-          "path" : "zkupdate.exe",
-          "sha256" : "1bc77277ccf707e97e4186aa2850ecb39899c4577a2dcf6b0f53d7d8e00809b3",
-          "size" : 933888
+          "mode": "replace",
+          "path": "zkupdate.exe",
+          "sha256": "1bc77277ccf707e97e4186aa2850ecb39899c4577a2dcf6b0f53d7d8e00809b3",
+          "size": 933888
         }
       ],
-      "from" : 
-      [
+      "from": [
         "*"
       ],
-      "id" : "full-1.6.0.10",
-      "kind" : "full",
-      "seeds" : 
-      [
+      "id": "full-1.6.0.10",
+      "kind": "full",
+      "seeds": [
         {
-          "key" : "path",
-          "kind" : "modules-json",
-          "path" : "Modules/Modules.json"
+          "key": "path",
+          "kind": "modules-json",
+          "path": "Modules/Modules.json"
         }
       ],
-      "sha256" : "31f8fcedbe93934b674c192d39aa58601e20d75f3aedb3df5cedfe9f46e7d6e4",
-      "size" : 13971379,
-      "url" : "1.6.0.10/zkdesk-1.6.0.10-x64-full.zip"
+      "sha256": "31f8fcedbe93934b674c192d39aa58601e20d75f3aedb3df5cedfe9f46e7d6e4",
+      "size": 13971379,
+      "url": "1.6.0.10/zkdesk-1.6.0.10-x64-full.zip"
     }
   ],
-  "paused" : false,
-  "product" : "zkdesk",
-  "released_at" : "2026-12-01T13:43:40Z",
-  "rollout" : 100,
-  "schema" : 1,
-  "version" : "1.6.0.10"
+  "paused": false,
+  "product": "zkdesk",
+  "released_at": "2026-12-01T13:43:40Z",
+  "rollout": 100,
+  "schema": 1,
+  "version": "1.6.0.10"
 }
