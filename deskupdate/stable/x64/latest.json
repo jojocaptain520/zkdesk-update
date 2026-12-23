@@ -5,7 +5,7 @@
   "min_version" : "0.0.0.0",
   "notes" : 
   {
-    "zh" : "· 盒子新增「详细」查看方式，可按名称、大小、修改时间、类型排序\r\n· 标题栏与标签栏可以合并成一行（设置中心 → 基本设置 → 盒子），标签太多时可滚轮或箭头切换\r\n· 修复新建标签时可能崩溃的问题；锁定的盒子会在每个标签名前显示锁图标"
+    "zh" : "· 工具箱全新改版为可停靠工具条：支持屏幕四边停靠、悬停放大、边缘自动隐藏与触边唤出，隐藏后露出的边条带 Caps / Num / Scroll 锁键指示灯\r\n· 设置中心「自动检查更新」升级为四档策略：关闭自动检查、仅检查、下载并提醒安装、下载并自动安装\r\n· 移除旧版经典工具箱，桌面、托盘和盒子菜单统一为「工具条」"
   },
   "notes_url" : {},
   "packages" : 
@@ -17,20 +17,32 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "3b0de1ae63a2fdc54bec6a996819959a3d8f2071c4cb3b06a6c89976a9a5fe97",
-          "size" : 28405248
+          "sha256" : "974824393e28187a7eccae55265c82d4b74ccce55b8dd7365f9a377a96f0ce59",
+          "size" : 28453376
+        },
+        {
+          "mode" : "replace",
+          "path" : "zkdesk_svc.exe",
+          "sha256" : "e23f9fd3f8637e0ec54e6868b0281fd65c8c65c4bfa24ce74a668b2a6c657f7c",
+          "size" : 650752
+        },
+        {
+          "mode" : "replace",
+          "path" : "zkupdate.exe",
+          "sha256" : "5769b4b02ecb36724f0ab318814f8e9249b5fcaffba023353bc546aa978da499",
+          "size" : 933888
         }
       ],
       "from" : 
       [
-        "1.6.0.10"
+        "1.6.1.0"
       ],
-      "id" : "delta-1.6.0.10-1.6.1.0",
+      "id" : "delta-1.6.1.0-1.6.2.0",
       "kind" : "delta",
       "seeds" : [],
-      "sha256" : "030a1a68ff628480a3fc4b9102dbbbf3a07841d78556756a1a69f0b38385dbb2",
-      "size" : 12839670,
-      "url" : "1.6.1.0/zkdesk-1.6.0.10-to-1.6.1.0-x64.zip"
+      "sha256" : "4a4273314a64cdef1e08653140eb8555625957c27d69d07e77a4e62fce7478e7",
+      "size" : 13563729,
+      "url" : "1.6.2.0/zkdesk-1.6.1.0-to-1.6.2.0-x64.zip"
     },
     {
       "delete" : [],
@@ -99,19 +111,19 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "3b0de1ae63a2fdc54bec6a996819959a3d8f2071c4cb3b06a6c89976a9a5fe97",
-          "size" : 28405248
+          "sha256" : "974824393e28187a7eccae55265c82d4b74ccce55b8dd7365f9a377a96f0ce59",
+          "size" : 28453376
         },
         {
           "mode" : "replace",
           "path" : "zkdesk_svc.exe",
-          "sha256" : "64be29e0e6504e8bfcf920bb0ccce303ec3dc49d1f980a80f39de409971813cf",
+          "sha256" : "e23f9fd3f8637e0ec54e6868b0281fd65c8c65c4bfa24ce74a668b2a6c657f7c",
           "size" : 650752
         },
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "1bc77277ccf707e97e4186aa2850ecb39899c4577a2dcf6b0f53d7d8e00809b3",
+          "sha256" : "5769b4b02ecb36724f0ab318814f8e9249b5fcaffba023353bc546aa978da499",
           "size" : 933888
         }
       ],
@@ -119,7 +131,7 @@
       [
         "*"
       ],
-      "id" : "full-1.6.1.0",
+      "id" : "full-1.6.2.0",
       "kind" : "full",
       "seeds" : 
       [
@@ -129,15 +141,15 @@
           "path" : "Modules/Modules.json"
         }
       ],
-      "sha256" : "a0c382773c6bb079486f3c50bb63dbe9420d310658c3541982b1935f9a1eea01",
-      "size" : 14003310,
-      "url" : "1.6.1.0/zkdesk-1.6.1.0-x64-full.zip"
+      "sha256" : "6d5e74a0ce608cdfcfa7ee852e4f0bc53469eceba084ec49f55df014ea7a5bcb",
+      "size" : 14023315,
+      "url" : "1.6.2.0/zkdesk-1.6.2.0-x64-full.zip"
     }
   ],
   "paused" : false,
   "product" : "zkdesk",
-  "released_at" : "2026-12-12T02:17:15Z",
+  "released_at" : "2026-12-23T01:49:29Z",
   "rollout" : 100,
   "schema" : 1,
-  "version" : "1.6.1.0"
+  "version" : "1.6.2.0"
 }
