@@ -5,7 +5,7 @@
   "min_version" : "0.0.0.0",
   "notes" : 
   {
-    "zh" : "· 修复“下载并自动安装”在确认管理员权限后没有安装、没有自动启动、仍停留在旧版本的问题\r\n· 自动更新失败时会自动恢复运行旧版本，不会让程序停留在关闭状态"
+    "zh" : "· 万年历界面重新设计：液态玻璃质感，农历与日号成组显示，日期间距更清晰\r\n· 选中日期改为整块高亮，休/班标记更清楚，非本月休/班改为灰色显示\r\n· 规范万年历窗口尺寸并限制缩放范围，修复右下角缩放时光标不变的问题"
   },
   "notes_url" : {},
   "packages" : 
@@ -17,38 +17,38 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "de6d0164c0c474fe47c622d8bc6cc49c422bcdb30e996d5218ab94700d574994",
-          "size" : 28916224
+          "sha256" : "82c87f189d7ff302541fa5594ab96231628884eef286f904c492acbf1dcc715a",
+          "size" : 28924416
         },
         {
           "mode" : "replace",
           "path" : "zkdesk_svc.exe",
-          "sha256" : "ff0ba14e228650b7dc25c0f817ff7b7a424006a9bd9b0364f5339734052807a6",
+          "sha256" : "09aa803b60e1b97735c7b7c72acc5f9b8f2ce7ed4237b26ce72efdeed2ecdc7f",
           "size" : 654848
         },
         {
           "mode" : "preserve",
           "path" : "zkupdate.exe",
-          "sha256" : "c6d25caf6830bc7ba0295213a7e1d1cf7db952f65e53e4d74844f8434b7e5846",
+          "sha256" : "07318ae8dfc6551be29a6c3efbc9b3bce8f7e227c092da321abe325b9caa60f6",
           "size" : 933888
         },
         {
           "mode" : "replace",
           "path" : "zkupdate_new.exe",
-          "sha256" : "c6d25caf6830bc7ba0295213a7e1d1cf7db952f65e53e4d74844f8434b7e5846",
+          "sha256" : "07318ae8dfc6551be29a6c3efbc9b3bce8f7e227c092da321abe325b9caa60f6",
           "size" : 933888
         }
       ],
       "from" : 
       [
-        "1.6.3.0"
+        "1.6.3.1"
       ],
-      "id" : "delta-1.6.3.0-1.6.3.1",
+      "id" : "delta-1.6.3.1-1.6.3.2",
       "kind" : "delta",
       "seeds" : [],
-      "sha256" : "1539ceee2cd4fa62c54c1252893885b6c6209c0e77fd7ec7a93349fa16c1c1cb",
-      "size" : 14145029,
-      "url" : "1.6.3.1/zkdesk-1.6.3.0-to-1.6.3.1-x64.zip"
+      "sha256" : "e1367c3d6b4ef3d09d5b1d6ded5c68f4dec2c39bb80cbb263bc432efdfbcba01",
+      "size" : 14149977,
+      "url" : "1.6.3.2/zkdesk-1.6.3.1-to-1.6.3.2-x64.zip"
     },
     {
       "delete" : [],
@@ -117,25 +117,25 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "de6d0164c0c474fe47c622d8bc6cc49c422bcdb30e996d5218ab94700d574994",
-          "size" : 28916224
+          "sha256" : "82c87f189d7ff302541fa5594ab96231628884eef286f904c492acbf1dcc715a",
+          "size" : 28924416
         },
         {
           "mode" : "replace",
           "path" : "zkdesk_svc.exe",
-          "sha256" : "ff0ba14e228650b7dc25c0f817ff7b7a424006a9bd9b0364f5339734052807a6",
+          "sha256" : "09aa803b60e1b97735c7b7c72acc5f9b8f2ce7ed4237b26ce72efdeed2ecdc7f",
           "size" : 654848
         },
         {
           "mode" : "preserve",
           "path" : "zkupdate.exe",
-          "sha256" : "c6d25caf6830bc7ba0295213a7e1d1cf7db952f65e53e4d74844f8434b7e5846",
+          "sha256" : "07318ae8dfc6551be29a6c3efbc9b3bce8f7e227c092da321abe325b9caa60f6",
           "size" : 933888
         },
         {
           "mode" : "replace",
           "path" : "zkupdate_new.exe",
-          "sha256" : "c6d25caf6830bc7ba0295213a7e1d1cf7db952f65e53e4d74844f8434b7e5846",
+          "sha256" : "07318ae8dfc6551be29a6c3efbc9b3bce8f7e227c092da321abe325b9caa60f6",
           "size" : 933888
         }
       ],
@@ -143,7 +143,7 @@
       [
         "*"
       ],
-      "id" : "full-1.6.3.1",
+      "id" : "full-1.6.3.2",
       "kind" : "full",
       "seeds" : 
       [
@@ -153,15 +153,15 @@
           "path" : "Modules/Modules.json"
         }
       ],
-      "sha256" : "79455d255eb64e636bf9a6880006ee0aa36f101761e18593c2c27450235cb04c",
-      "size" : 14604615,
-      "url" : "1.6.3.1/zkdesk-1.6.3.1-x64-full.zip"
+      "sha256" : "d81f2f89688fcd9d72bf0913bb301cefb273cb1807d825c1b4f5e2d96b0f0a3d",
+      "size" : 14609563,
+      "url" : "1.6.3.2/zkdesk-1.6.3.2-x64-full.zip"
     }
   ],
   "paused" : false,
   "product" : "zkdesk",
-  "released_at" : "2026-12-24T02:21:30Z",
+  "released_at" : "2026-12-24T03:18:09Z",
   "rollout" : 100,
   "schema" : 1,
-  "version" : "1.6.3.1"
+  "version" : "1.6.3.2"
 }
