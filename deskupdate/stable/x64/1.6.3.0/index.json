@@ -53,17 +53,17 @@
     },
     {
       "path" : "zkdesk64.exe",
-      "sha256" : "974824393e28187a7eccae55265c82d4b74ccce55b8dd7365f9a377a96f0ce59",
-      "size" : 28453376
+      "sha256" : "0144a3e502dd9f61a4874083568ff9494a1df6852cc4299835a605ef11ba3b22",
+      "size" : 28911104
     },
     {
       "path" : "zkdesk_svc.exe",
-      "sha256" : "e23f9fd3f8637e0ec54e6868b0281fd65c8c65c4bfa24ce74a668b2a6c657f7c",
+      "sha256" : "eca67181f2c1e278bca1442ec3cadae369a56fceecf50204538948416c90297e",
       "size" : 650752
     },
     {
       "path" : "zkupdate.exe",
-      "sha256" : "5769b4b02ecb36724f0ab318814f8e9249b5fcaffba023353bc546aa978da499",
+      "sha256" : "4f0342e829cb02897433791deb979382ff489f27ff6ad91f38c843c22a061388",
       "size" : 933888
     }
   ]

@@ -5,7 +5,7 @@
   "min_version" : "0.0.0.0",
   "notes" : 
   {
-    "zh" : "· 修复动态壁纸下重启资源管理器后桌面层可能崩溃、无法恢复的问题\r\n· 修复版本识别异常导致更新中心反复提示同一版本，或已是最新仍提示更新的问题\r\n· 置顶的便签、待办、天气和资讯现在也支持停靠吸附；托盘菜单移除「天气」入口"
+    "zh" : "· 新增「万年历」：工具条日历图标与今日悬浮卡片，支持农历/节气/节假日、纪念日、待办和便签联动、日期搜索与日期计算，可导出图片或 PDF\r\n· 工具条图标更有立体感，悬停时播放一次动效；内置工具与外部工具分组显示，新环境默认底部居中并开启自动隐藏\r\n· 修复锁定位置时按住图标移出再松开仍会启动的问题；自动更新在开机网络未就绪时会等网络稳定后再检查，失败自动重试"
   },
   "notes_url" : {},
   "packages" : 
@@ -17,32 +17,32 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "9dd5e553977967a60d03ced476a1d5dce3fd683506815b41e7d3d40a2ca812ed",
-          "size" : 28460032
+          "sha256" : "0144a3e502dd9f61a4874083568ff9494a1df6852cc4299835a605ef11ba3b22",
+          "size" : 28911104
         },
         {
           "mode" : "replace",
           "path" : "zkdesk_svc.exe",
-          "sha256" : "ef9e40277fe5b5e366c9085e3c4aaf6a8dd8d6b1517a1f26a5294e86f857fc69",
+          "sha256" : "eca67181f2c1e278bca1442ec3cadae369a56fceecf50204538948416c90297e",
           "size" : 650752
         },
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "1f0685cda071a4620bf1bd9e0e0a2d598033285cde8a855c645bb2c7b1e50e56",
+          "sha256" : "4f0342e829cb02897433791deb979382ff489f27ff6ad91f38c843c22a061388",
           "size" : 933888
         }
       ],
       "from" : 
       [
-        "1.6.2.0"
+        "1.6.2.1"
       ],
-      "id" : "delta-1.6.2.0-1.6.2.1",
+      "id" : "delta-1.6.2.1-1.6.3.0",
       "kind" : "delta",
       "seeds" : [],
-      "sha256" : "8f9a29c343f815f011b8ce7b946ed81926dfd953efd8aecff035f00a4a77c7f1",
-      "size" : 13565539,
-      "url" : "1.6.2.1/zkdesk-1.6.2.0-to-1.6.2.1-x64.zip"
+      "sha256" : "c826135056738c0337e9715d4dd2d0be9dbcc97f07798bf3d2e72382127158e3",
+      "size" : 13752691,
+      "url" : "1.6.3.0/zkdesk-1.6.2.1-to-1.6.3.0-x64.zip"
     },
     {
       "delete" : [],
@@ -111,19 +111,19 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "9dd5e553977967a60d03ced476a1d5dce3fd683506815b41e7d3d40a2ca812ed",
-          "size" : 28460032
+          "sha256" : "0144a3e502dd9f61a4874083568ff9494a1df6852cc4299835a605ef11ba3b22",
+          "size" : 28911104
         },
         {
           "mode" : "replace",
           "path" : "zkdesk_svc.exe",
-          "sha256" : "ef9e40277fe5b5e366c9085e3c4aaf6a8dd8d6b1517a1f26a5294e86f857fc69",
+          "sha256" : "eca67181f2c1e278bca1442ec3cadae369a56fceecf50204538948416c90297e",
           "size" : 650752
         },
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "1f0685cda071a4620bf1bd9e0e0a2d598033285cde8a855c645bb2c7b1e50e56",
+          "sha256" : "4f0342e829cb02897433791deb979382ff489f27ff6ad91f38c843c22a061388",
           "size" : 933888
         }
       ],
@@ -131,7 +131,7 @@
       [
         "*"
       ],
-      "id" : "full-1.6.2.1",
+      "id" : "full-1.6.3.0",
       "kind" : "full",
       "seeds" : 
       [
@@ -141,15 +141,15 @@
           "path" : "Modules/Modules.json"
         }
       ],
-      "sha256" : "e06014a933ae5678b0f4d7cbe0099e16e490a34000be7ce4a3c0645ef4a3de37",
-      "size" : 14025125,
-      "url" : "1.6.2.1/zkdesk-1.6.2.1-x64-full.zip"
+      "sha256" : "a2e473d3e5ebd6805aef8c37e803a7b32baa5d571337712609ad95c39be960e8",
+      "size" : 14212277,
+      "url" : "1.6.3.0/zkdesk-1.6.3.0-x64-full.zip"
     }
   ],
   "paused" : false,
   "product" : "zkdesk",
-  "released_at" : "2026-12-23T04:29:51Z",
+  "released_at" : "2026-12-24T01:26:45Z",
   "rollout" : 100,
   "schema" : 1,
-  "version" : "1.6.2.1"
+  "version" : "1.6.3.0"
 }
