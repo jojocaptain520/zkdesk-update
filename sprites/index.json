@@ -1,0 +1,75 @@
+{
+    "schema":  "1",
+    "updated":  "2026-12-19 21:18",
+    "sprites":  [
+                    {
+                        "id":  "orange_cat",
+                        "name":  "橘猫 · 小喵",
+                        "desc":  "SVG 分层示例精灵包：矢量部件 + 关键帧骨架动画（呼吸/眨眼/看鼠标/尾巴跟随）",
+                        "version":  "1.2.0",
+                        "cover":  "covers/orange_cat.png",
+                        "files":  [
+                                      {
+                                          "path":  "actions.json",
+                                          "size":  1164,
+                                          "sha256":  "66c5ad386ecc55590ce65c3a51070bd75b2192e0330d8f9819d06cd4a3f34972"
+                                      },
+                                      {
+                                          "path":  "audio/meow.wav",
+                                          "size":  18566,
+                                          "sha256":  "096f871e2b58ac6375b2e9a8aa6d9a27cb00febe963f439449013cfd9c8c9f59"
+                                      },
+                                      {
+                                          "path":  "preview.png",
+                                          "size":  37051,
+                                          "sha256":  "8ce28e1761aed417ebe07310235c818988a68779993e5c2c28cd11d26bd181ef"
+                                      },
+                                      {
+                                          "path":  "sprite.json",
+                                          "size":  40027,
+                                          "sha256":  "5585b5e5854091a53007cdac5f2607dd1577be4b3b4cc3d1ad7ccf59f1222293"
+                                      },
+                                      {
+                                          "path":  "svg/body.svg",
+                                          "size":  462,
+                                          "sha256":  "4583928954b543a5015706c7ed1a69c6964178b74570ffdb0d4e247acdfc9835"
+                                      },
+                                      {
+                                          "path":  "svg/ear_l.svg",
+                                          "size":  335,
+                                          "sha256":  "49838e7cf38c9650a6e78350f9774c3dca4c3748c4e91e061519642ff61eacea"
+                                      },
+                                      {
+                                          "path":  "svg/ear_r.svg",
+                                          "size":  388,
+                                          "sha256":  "069cbc026a0c87ca167103a07cf1fc7f743c38a75137c04e7417b08307ee07e4"
+                                      },
+                                      {
+                                          "path":  "svg/eye.svg",
+                                          "size":  263,
+                                          "sha256":  "150a588697df966b36db728193f853fa7af604a27d70d6646bdad3ea870ef23c"
+                                      },
+                                      {
+                                          "path":  "svg/head.svg",
+                                          "size":  805,
+                                          "sha256":  "2b2bdae86b98c279168e854131b188d960e545d6ccc77464a8169aa4f23952b8"
+                                      },
+                                      {
+                                          "path":  "svg/mouth_open.svg",
+                                          "size":  244,
+                                          "sha256":  "f605b344e5db5ff35fc2ddcca125755b2c162817df92a06a1fcfcc42e330fa33"
+                                      },
+                                      {
+                                          "path":  "svg/paw.svg",
+                                          "size":  288,
+                                          "sha256":  "53318fbaf5b879f9d8d726545de12c302e8a156f9d932bb2aed29b0898d8b66a"
+                                      },
+                                      {
+                                          "path":  "svg/tail.svg",
+                                          "size":  447,
+                                          "sha256":  "61e22b09f2a27265b890d0fba921f59b188e84281100f3c6e53cfa66390bfa9c"
+                                      }
+                                  ]
+                    }
+                ]
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "cat_bow",
+    "name": "清理桌面 · 小猫作揖",
+    "confirm": "让小猫作个揖，把 {count} 个图标收进盒子？",
+    "executor": "timeline",
+    "say": {
+      "start": "喵～交给我吧！"
+    },
+    "clips": {
+      "fetch": "walk",
+      "celebrate": "happy"
+    },
+    "steps": [
+      {
+        "say": "小喵作揖，开始整理！"
+      },
+      {
+        "foreach": "looseIcons",
+        "steps": [
+          {
+            "moveTo": "icon",
+            "speed": 950,
+            "clip": "walk"
+          },
+          {
+            "detachIcon": true
+          },
+          {
+            "faceTo": "dropPoint"
+          },
+          {
+            "wait": 0.12,
+            "clip": "windup"
+          },
+          {
+            "spawnFlyer": {
+              "from": "hand",
+              "to": "dropPoint",
+              "arc": 70,
+              "spin": 600,
+              "duration": 0.45,
+              "clip": "cast"
+            }
+          },
+          {
+            "fx": "sparkles:4"
+          }
+        ]
+      },
+      {
+        "say": "收好啦～"
+      },
+      {
+        "finish": true
+      }
+    ]
+  }
+]

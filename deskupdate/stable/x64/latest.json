@@ -5,7 +5,7 @@
   "min_version" : "0.0.0.0",
   "notes" : 
   {
-    "zh" : "· 天气组件收起态改为横向玻璃卡片，显示城市、当前温度、天气、体感、空气质量和风力\r\n· 天气收起卡片支持单击展开，鼠标悬停时显示刷新、展开和关闭按钮"
+    "zh" : "· 修复全新安装 Win11 时桌面图标大小不一致、图标下不显示文件名的问题\r\n· 修复工具条首次运行不显示、以及换显示器后位置和大小不对的问题\r\n· 修复格子标签重命名时输入框位置错乱的问题"
   },
   "notes_url" : {},
   "packages" : 
@@ -17,38 +17,26 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "6578ff415b80604395783cec49def5c96195a338da3cd6a88f0d8f2054e67a96",
-          "size" : 28932096
+          "sha256" : "ef11395621b61bfc7b3b8b0e8f309e6a5e930b28ac664488f9a06e02597c90d7",
+          "size" : 28955648
         },
         {
           "mode" : "replace",
-          "path" : "zkdesk_svc.exe",
-          "sha256" : "ca51092d51951f20baf02059ff56a9c60804e1488d2cf7c1692fe31f71b87908",
-          "size" : 654848
-        },
-        {
-          "mode" : "preserve",
           "path" : "zkupdate.exe",
-          "sha256" : "2c7a5ebff03c43903bd08996a759d46743b6f6e318901f89865e049a4a114b5a",
-          "size" : 933888
-        },
-        {
-          "mode" : "replace",
-          "path" : "zkupdate_new.exe",
-          "sha256" : "2c7a5ebff03c43903bd08996a759d46743b6f6e318901f89865e049a4a114b5a",
+          "sha256" : "47926a32e9695853b61910b12ea8b5c578760e37af82d1da72020885fe71c555",
           "size" : 933888
         }
       ],
       "from" : 
       [
-        "1.6.3.2"
+        "1.6.3.3"
       ],
-      "id" : "delta-1.6.3.2-1.6.3.3",
+      "id" : "delta-1.6.3.3-1.6.3.4",
       "kind" : "delta",
       "seeds" : [],
-      "sha256" : "f4a75e9a2812c5fd21e300d70c7e8be9cc9ecec1c6a941f22176785d41152ef7",
-      "size" : 14153500,
-      "url" : "1.6.3.3/zkdesk-1.6.3.2-to-1.6.3.3-x64.zip"
+      "sha256" : "8962a37c50d65bf5ffef0440fde39e34d84e77b23ff4eeb86d5ea687f9f5e26c",
+      "size" : 13457663,
+      "url" : "1.6.3.4/zkdesk-1.6.3.3-to-1.6.3.4-x64.zip"
     },
     {
       "delete" : [],
@@ -117,8 +105,8 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "6578ff415b80604395783cec49def5c96195a338da3cd6a88f0d8f2054e67a96",
-          "size" : 28932096
+          "sha256" : "ef11395621b61bfc7b3b8b0e8f309e6a5e930b28ac664488f9a06e02597c90d7",
+          "size" : 28955648
         },
         {
           "mode" : "replace",
@@ -127,15 +115,9 @@
           "size" : 654848
         },
         {
-          "mode" : "preserve",
-          "path" : "zkupdate.exe",
-          "sha256" : "2c7a5ebff03c43903bd08996a759d46743b6f6e318901f89865e049a4a114b5a",
-          "size" : 933888
-        },
-        {
           "mode" : "replace",
-          "path" : "zkupdate_new.exe",
-          "sha256" : "2c7a5ebff03c43903bd08996a759d46743b6f6e318901f89865e049a4a114b5a",
+          "path" : "zkupdate.exe",
+          "sha256" : "47926a32e9695853b61910b12ea8b5c578760e37af82d1da72020885fe71c555",
           "size" : 933888
         }
       ],
@@ -143,7 +125,7 @@
       [
         "*"
       ],
-      "id" : "full-1.6.3.3",
+      "id" : "full-1.6.3.4",
       "kind" : "full",
       "seeds" : 
       [
@@ -153,15 +135,15 @@
           "path" : "Modules/Modules.json"
         }
       ],
-      "sha256" : "e3e67c5c9396f873609f612b0f97b3c93832190bb99112eae593cb809591ef1c",
-      "size" : 14613086,
-      "url" : "1.6.3.3/zkdesk-1.6.3.3-x64-full.zip"
+      "sha256" : "7426470ca036ee7580e9c2b9fd03c55368bf8e9b8fa0cdee8d093f8ad1bc022b",
+      "size" : 14236614,
+      "url" : "1.6.3.4/zkdesk-1.6.3.4-x64-full.zip"
     }
   ],
   "paused" : false,
   "product" : "zkdesk",
-  "released_at" : "2026-12-24T04:54:10Z",
+  "released_at" : "2026-12-24T11:06:31Z",
   "rollout" : 100,
   "schema" : 1,
-  "version" : "1.6.3.3"
+  "version" : "1.6.3.4"
 }
