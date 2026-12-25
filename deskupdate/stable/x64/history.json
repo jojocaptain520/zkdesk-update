@@ -2,8 +2,13 @@
     "schema":  1,
     "product":  "zkdesk",
     "channel":  "stable",
-    "updated_at":  "2026-12-24T11:06:30Z",
+    "updated_at":  "2026-12-25T09:21:31Z",
     "versions":  [
+                     {
+                         "version":  "1.6.3.5",
+                         "date":  "2026-12-25",
+                         "notes":  "· 修复多显示器不同缩放下，待办窗口字号不对的问题\n· 修复桌面多选时，选中框紧挨在一起、没有间隙的问题"
+                     },
                      {
                          "version":  "1.6.3.4",
                          "date":  "2026-12-24",

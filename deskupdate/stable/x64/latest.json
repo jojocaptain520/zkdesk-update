@@ -5,7 +5,7 @@
   "min_version" : "0.0.0.0",
   "notes" : 
   {
-    "zh" : "· 修复全新安装 Win11 时桌面图标大小不一致、图标下不显示文件名的问题\r\n· 修复工具条首次运行不显示、以及换显示器后位置和大小不对的问题\r\n· 修复格子标签重命名时输入框位置错乱的问题"
+    "zh" : "· 修复多显示器不同缩放下，待办窗口字号不对的问题\r\n· 修复桌面多选时，选中框紧挨在一起、没有间隙的问题"
   },
   "notes_url" : {},
   "packages" : 
@@ -17,26 +17,26 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "ef11395621b61bfc7b3b8b0e8f309e6a5e930b28ac664488f9a06e02597c90d7",
-          "size" : 28955648
+          "sha256" : "58b148253f5ad748f4e26ddd87ffd031de5cedce6d8eb5a9f65d1ccde2de03ba",
+          "size" : 28957184
         },
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "47926a32e9695853b61910b12ea8b5c578760e37af82d1da72020885fe71c555",
+          "sha256" : "a70d50e04f22ed589b7031ddc0d48a721eaebddb8b7bb3a69896c917cb7bbff8",
           "size" : 933888
         }
       ],
       "from" : 
       [
-        "1.6.3.3"
+        "1.6.3.4"
       ],
-      "id" : "delta-1.6.3.3-1.6.3.4",
+      "id" : "delta-1.6.3.4-1.6.3.5",
       "kind" : "delta",
       "seeds" : [],
-      "sha256" : "8962a37c50d65bf5ffef0440fde39e34d84e77b23ff4eeb86d5ea687f9f5e26c",
-      "size" : 13457663,
-      "url" : "1.6.3.4/zkdesk-1.6.3.3-to-1.6.3.4-x64.zip"
+      "sha256" : "02f1428d6e3508899e52e39af79987eca004ba468cec881e7a8e2e53d101c67e",
+      "size" : 13458520,
+      "url" : "1.6.3.5/zkdesk-1.6.3.4-to-1.6.3.5-x64.zip"
     },
     {
       "delete" : [],
@@ -105,8 +105,8 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "ef11395621b61bfc7b3b8b0e8f309e6a5e930b28ac664488f9a06e02597c90d7",
-          "size" : 28955648
+          "sha256" : "58b148253f5ad748f4e26ddd87ffd031de5cedce6d8eb5a9f65d1ccde2de03ba",
+          "size" : 28957184
         },
         {
           "mode" : "replace",
@@ -117,7 +117,7 @@
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "47926a32e9695853b61910b12ea8b5c578760e37af82d1da72020885fe71c555",
+          "sha256" : "a70d50e04f22ed589b7031ddc0d48a721eaebddb8b7bb3a69896c917cb7bbff8",
           "size" : 933888
         }
       ],
@@ -125,7 +125,7 @@
       [
         "*"
       ],
-      "id" : "full-1.6.3.4",
+      "id" : "full-1.6.3.5",
       "kind" : "full",
       "seeds" : 
       [
@@ -135,15 +135,15 @@
           "path" : "Modules/Modules.json"
         }
       ],
-      "sha256" : "7426470ca036ee7580e9c2b9fd03c55368bf8e9b8fa0cdee8d093f8ad1bc022b",
-      "size" : 14236614,
-      "url" : "1.6.3.4/zkdesk-1.6.3.4-x64-full.zip"
+      "sha256" : "d1c2e732029c74f6c4aed5f93479bd1a8c8df9d19f1243a36b6becede23e7a28",
+      "size" : 14237471,
+      "url" : "1.6.3.5/zkdesk-1.6.3.5-x64-full.zip"
     }
   ],
   "paused" : false,
   "product" : "zkdesk",
-  "released_at" : "2026-12-24T11:06:31Z",
+  "released_at" : "2026-12-25T09:21:32Z",
   "rollout" : 100,
   "schema" : 1,
-  "version" : "1.6.3.4"
+  "version" : "1.6.3.5"
 }
