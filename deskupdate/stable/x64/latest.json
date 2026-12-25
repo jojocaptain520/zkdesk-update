@@ -5,54 +5,64 @@
   "min_version" : "0.0.0.0",
   "notes" : 
   {
-    "zh" : "· 修复多显示器不同缩放下，待办窗口字号不对的问题\r\n· 修复桌面多选时，选中框紧挨在一起、没有间隙的问题"
+    "zh" : "· 修复桌面和盒子里多选时，选中框之间没有间隙的问题"
   },
   "notes_url" : {},
   "packages" : 
   [
     {
-      "delete" : [],
+      "delete" : 
+      [
+        "Modules/ContextMenuManager/ContextMenuManager.exe"
+      ],
       "files" : 
       [
         {
+          "mode" : "seed",
+          "path" : "Modules/Modules.json",
+          "sha256" : "0814eef8e54117eaeeee2428456dfb372e0208b188cf6a373f0b9db76785d4c7",
+          "size" : 508
+        },
+        {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "58b148253f5ad748f4e26ddd87ffd031de5cedce6d8eb5a9f65d1ccde2de03ba",
+          "sha256" : "6198bef17b55aeb69573b5d2815766fdaa7355c896bc29c7854dcf3c913eb7c4",
           "size" : 28957184
         },
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "a70d50e04f22ed589b7031ddc0d48a721eaebddb8b7bb3a69896c917cb7bbff8",
+          "sha256" : "08b56c19dbe5e71c010c6db12a7dd4f457e76f4051fe9d95ac4a98607413d5a4",
           "size" : 933888
         }
       ],
       "from" : 
       [
-        "1.6.3.4"
+        "1.6.3.5"
       ],
-      "id" : "delta-1.6.3.4-1.6.3.5",
+      "id" : "delta-1.6.3.5-1.6.3.6",
       "kind" : "delta",
-      "seeds" : [],
-      "sha256" : "02f1428d6e3508899e52e39af79987eca004ba468cec881e7a8e2e53d101c67e",
-      "size" : 13458520,
-      "url" : "1.6.3.5/zkdesk-1.6.3.4-to-1.6.3.5-x64.zip"
+      "seeds" : 
+      [
+        {
+          "key" : "path",
+          "kind" : "modules-json",
+          "path" : "Modules/Modules.json"
+        }
+      ],
+      "sha256" : "8320487187cbe207c76eaa9f9fb1f81cb513e85721aa44f89716924de59b2eca",
+      "size" : 13459117,
+      "url" : "1.6.3.6/zkdesk-1.6.3.5-to-1.6.3.6-x64.zip"
     },
     {
       "delete" : [],
       "files" : 
       [
         {
-          "mode" : "replace",
-          "path" : "Modules/ContextMenuManager/ContextMenuManager.exe",
-          "sha256" : "1352c2222d2d28dd1a8824334f16c0676dfe88cd7211de873ec9b125f6782ec7",
-          "size" : 552960
-        },
-        {
           "mode" : "seed",
           "path" : "Modules/Modules.json",
-          "sha256" : "f31ed2beca57336f5ba0abc6ed685e9afebe7bcf0303d10655744ea0216b982c",
-          "size" : 852
+          "sha256" : "0814eef8e54117eaeeee2428456dfb372e0208b188cf6a373f0b9db76785d4c7",
+          "size" : 508
         },
         {
           "mode" : "preserve",
@@ -105,7 +115,7 @@
         {
           "mode" : "replace",
           "path" : "zkdesk64.exe",
-          "sha256" : "58b148253f5ad748f4e26ddd87ffd031de5cedce6d8eb5a9f65d1ccde2de03ba",
+          "sha256" : "6198bef17b55aeb69573b5d2815766fdaa7355c896bc29c7854dcf3c913eb7c4",
           "size" : 28957184
         },
         {
@@ -117,7 +127,7 @@
         {
           "mode" : "replace",
           "path" : "zkupdate.exe",
-          "sha256" : "a70d50e04f22ed589b7031ddc0d48a721eaebddb8b7bb3a69896c917cb7bbff8",
+          "sha256" : "08b56c19dbe5e71c010c6db12a7dd4f457e76f4051fe9d95ac4a98607413d5a4",
           "size" : 933888
         }
       ],
@@ -125,7 +135,7 @@
       [
         "*"
       ],
-      "id" : "full-1.6.3.5",
+      "id" : "full-1.6.3.6",
       "kind" : "full",
       "seeds" : 
       [
@@ -135,15 +145,15 @@
           "path" : "Modules/Modules.json"
         }
       ],
-      "sha256" : "d1c2e732029c74f6c4aed5f93479bd1a8c8df9d19f1243a36b6becede23e7a28",
-      "size" : 14237471,
-      "url" : "1.6.3.5/zkdesk-1.6.3.5-x64-full.zip"
+      "sha256" : "f4efff7a39745f96e9bacb0597d8f6d440c761e70dc0e6d58b8c08b711609180",
+      "size" : 13989733,
+      "url" : "1.6.3.6/zkdesk-1.6.3.6-x64-full.zip"
     }
   ],
   "paused" : false,
   "product" : "zkdesk",
-  "released_at" : "2026-12-25T09:21:32Z",
+  "released_at" : "2026-12-25T11:14:11Z",
   "rollout" : 100,
   "schema" : 1,
-  "version" : "1.6.3.5"
+  "version" : "1.6.3.6"
 }

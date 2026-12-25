@@ -2,14 +2,9 @@
   "files" : 
   [
     {
-      "path" : "Modules/ContextMenuManager/ContextMenuManager.exe",
-      "sha256" : "1352c2222d2d28dd1a8824334f16c0676dfe88cd7211de873ec9b125f6782ec7",
-      "size" : 552960
-    },
-    {
       "path" : "Modules/Modules.json",
-      "sha256" : "f31ed2beca57336f5ba0abc6ed685e9afebe7bcf0303d10655744ea0216b982c",
-      "size" : 852
+      "sha256" : "0814eef8e54117eaeeee2428456dfb372e0208b188cf6a373f0b9db76785d4c7",
+      "size" : 508
     },
     {
       "path" : "ScreenSaver.scr",
@@ -53,8 +48,8 @@
     },
     {
       "path" : "zkdesk64.exe",
-      "sha256" : "ef11395621b61bfc7b3b8b0e8f309e6a5e930b28ac664488f9a06e02597c90d7",
-      "size" : 28955648
+      "sha256" : "6198bef17b55aeb69573b5d2815766fdaa7355c896bc29c7854dcf3c913eb7c4",
+      "size" : 28957184
     },
     {
       "path" : "zkdesk_svc.exe",
@@ -63,7 +58,7 @@
     },
     {
       "path" : "zkupdate.exe",
-      "sha256" : "47926a32e9695853b61910b12ea8b5c578760e37af82d1da72020885fe71c555",
+      "sha256" : "08b56c19dbe5e71c010c6db12a7dd4f457e76f4051fe9d95ac4a98607413d5a4",
       "size" : 933888
     }
   ]
